@@ -1,0 +1,15 @@
+{
+  "name": "smart-ride-launcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Convenience launcher for the Smart Ride project in ./smart-ride-booking",
+  "scripts": {
+    "install:all": "npm --prefix smart-ride-booking run install:all",
+    "dev": "npm --prefix smart-ride-booking run dev",
+    "dev:server": "npm --prefix smart-ride-booking run dev:server",
+    "dev:client": "npm --prefix smart-ride-booking run dev:client",
+    "seed": "npm --prefix smart-ride-booking run seed",
+    "build": "npm --prefix smart-ride-booking run build",
+    "start": "npm --prefix smart-ride-booking run start"
+  }
+}
